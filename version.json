@@ -1,11 +1,11 @@
 {
-  "version": "2.17",
-  "date": "2026-11-27",
+  "version": "2.18",
+  "date": "2026-11-30",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Plusieurs points par document, chacun avec son statut (« + point » ou Alt+Entrée) ; le document prend le statut le plus sévère.",
-    "Cadre « Remarque(s) générale(s) » (fenêtre Colonnes), imprimé en tête des exports.",
-    "Photos sous les remarques : glisser une image ou la coller (Ctrl+V) dans la remarque ; reprises dans le PDF.",
-    "Importer un lot : points et remarques générales acceptés."
+    "Dossiers du projet choisis dans une arborescence de l'appli, à partir de « Group Seco » ; le dossier de travail sert aussi aux documents et au classement.",
+    "Dossier d'export choisi dans le dossier de travail (par défaut « Remarques <initiales> »).",
+    "Classer une copie : dossier choisi pour chaque section la première fois, puis retenu.",
+    "Retrouver les dossiers : dossiers déplacés ou supprimés reconnus, export cherché plus en profondeur, OneDrive lent signalé."
   ]
 }
