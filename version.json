@@ -1,10 +1,9 @@
 {
-  "version": "2.19",
+  "version": "2.20",
   "date": "2026-11-30",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Import Excel : avertissement avant le choix du fichier ; pour l'Excel d'un collègue, le skill seco-og-excel-to-app de Claude est conseillé. « Lecture incertaine » signalée dans le rapport.",
-    "Correction : arborescences des dossiers sur toute la largeur de la fenêtre du projet.",
-    "Néerlandais : type de dossier traduit dans « Retrouver les dossiers »."
+    "Dossier d'équipe : bandeau quand il faut le choisir à nouveau (publication pour la Vue équipe à l'arrêt), et recherche dans « Retrouver les dossiers ».",
+    "Publication dans le dossier d'équipe chaque jour d'utilisation, même sans changement."
   ]
 }
