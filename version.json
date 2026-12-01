@@ -1,8 +1,8 @@
 {
-  "version": "2.21",
-  "date": "2026-11-30",
+  "version": "2.22",
+  "date": "2026-12-01",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Dossier d'équipe : le fichier publié indique la version de l'appli (pour la Vue équipe)."
+    "Chaque point d'un document a sa propre Discussion, reprise au nouvel indice pour les points ouverts, et dans les exports."
   ]
 }
