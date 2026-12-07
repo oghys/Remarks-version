@@ -1,8 +1,8 @@
 {
-  "version": "2.22",
-  "date": "2026-12-01",
+  "version": "2.23",
+  "date": "2026-12-07",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Chaque point d'un document a sa propre Discussion, reprise au nouvel indice pour les points ouverts, et dans les exports."
+    "Gestion des projets : un filtre à côté du titre retrouve un projet par son numéro et / ou son nom."
   ]
 }
