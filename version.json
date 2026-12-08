@@ -1,9 +1,8 @@
 {
-  "version": "2.24",
-  "date": "2026-12-07",
+  "version": "2.25",
+  "date": "2026-12-08",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Mémo personnel par projet (bouton 📝 Mémo) : privé, jamais exporté ni partagé.",
-    "Le lot préparé par Claude se colle maintenant dans « Coller un bordereau ou un lot… », qui le reconnaît."
+    "Les boutons « + point » et ✕ ne cachent plus la remarque : ils s'effacent pendant la frappe et reviennent quand la souris bouge."
   ]
 }
