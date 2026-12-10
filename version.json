@@ -1,8 +1,8 @@
 {
-  "version": "2.26",
+  "version": "2.27",
   "date": "2026-12-10",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Quand OneDrive synchronise la base (par ex. au réveil du PC), l'appli garde vos saisies et réessaie seule, sans message d'erreur."
+    "La fenêtre des nouveautés se ferme par une croix en haut à droite."
   ]
 }
