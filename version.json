@@ -1,8 +1,9 @@
 {
-  "version": "2.27",
+  "version": "2.28",
   "date": "2026-12-10",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "La fenêtre des nouveautés se ferme par une croix en haut à droite."
+    "Le filtre Catégorie / sous-catégorie a sa propre liste (clic ou flèche ▾), avec les numéros des sections.",
+    "Dans un projet numéroté, ce filtre accepte aussi le numéro affiché (« 6.1 »)."
   ]
 }
