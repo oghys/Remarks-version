@@ -1,10 +1,8 @@
 {
-  "version": "2.31",
+  "version": "2.32",
   "date": "2026-12-14",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Nouveau bouton « 📋 Remarques générales » à côté du Mémo (la case de la fenêtre Colonnes disparaît).",
-    "Une remarque générale existante n'est plus jamais masquée : elle reste à l'écran et dans les exports.",
-    "Le Mémo devient « 🔒 Mémo » : visible par vous seul."
+    "Dans « Ajouter des fichiers », la liste des sous-catégories affiche les sous-niveaux en retrait sous leur parent."
   ]
 }
