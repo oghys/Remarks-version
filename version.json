@@ -1,8 +1,9 @@
 {
-  "version": "2.29",
+  "version": "2.30",
   "date": "2026-12-14",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Les listes de sous-catégories et d'émetteurs s'ouvrent à nouveau (liste de l'appli), avec les sous-niveaux en retrait."
+    "Les documents à contrôler portent l'étiquette NOUVEAU ou « MàJ · V5 » (avis précédent rappelé au survol).",
+    "Le compteur indique combien de documents à contrôler sont nouveaux."
   ]
 }
