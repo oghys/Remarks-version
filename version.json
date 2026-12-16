@@ -1,8 +1,8 @@
 {
-  "version": "2.33",
+  "version": "2.34",
   "date": "2026-12-16",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Ouverte depuis SharePoint, Teams ou Outlook sur le web, l'appli explique comment l'ouvrir depuis l'Explorateur Windows."
+    "Copier le tableau pour un mail : les photos des remarques sont copiées avec le tableau, sous la remarque."
   ]
 }
