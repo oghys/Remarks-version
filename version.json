@@ -1,8 +1,8 @@
 {
-  "version": "2.32",
-  "date": "2026-12-14",
+  "version": "2.33",
+  "date": "2026-12-16",
   "lien": "https://secobelgium.sharepoint.com/:f:/s/AInstein/IgBgnpTGFebNR6jfAdYQ7K1qATfVLmtRxVLRV7Epn_NWncI?e=yAnCrq",
   "nouveautes": [
-    "Dans « Ajouter des fichiers », la liste des sous-catégories affiche les sous-niveaux en retrait sous leur parent."
+    "Ouverte depuis SharePoint, Teams ou Outlook sur le web, l'appli explique comment l'ouvrir depuis l'Explorateur Windows."
   ]
 }
